@@ -14,13 +14,13 @@ x install nika
 
 ## Code insight
 
-Total: **1,168,823** lines of code across **3847** files in the top 5 languages.
+Total: **1,183,821** lines of code across **3888** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 1,017,410 | 37,842 | 68,667 | 3040 |
+| Rust | 1,032,405 | 38,242 | 69,655 | 3081 |
 | Json | 87,700 | 0 | 0 | 445 |
-| Toml | 18,726 | 2,537 | 2,573 | 116 |
+| Toml | 18,729 | 2,543 | 2,573 | 116 |
 | Sh | 14,909 | 5,660 | 1,799 | 190 |
 | JavaScript | 12,881 | 1,336 | 628 | 56 |
 
@@ -43,7 +43,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.125.2` (2026-11-26)
-- **Last commit**: 2026-12-01
+- **Last commit**: 2026-12-02
 - **Assets in release**: 8
 
 ## Popularity
@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 60 · **Merged PRs**: 1251 · **Open PRs**: 4 · **Closed issues**: 427 · **Open issues**: 41 · **Commits**: 2644
+- **Releases**: 60 · **Merged PRs**: 1260 · **Open PRs**: 4 · **Closed issues**: 436 · **Open issues**: 32 · **Commits**: 2653
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 7 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-02 | 14 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-02 | 22 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-04 | 60 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-06 | 60 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-11 | 60 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-03 | 7 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-04 | 13 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-04 | 22 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-06 | 60 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-08 | 60 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-13 | 60 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for nika lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T17:02:55Z._
+_Snapshot: `data/card/261203.yml` · 2026-12-03T00:34:03Z._
