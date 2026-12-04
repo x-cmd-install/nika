@@ -14,14 +14,14 @@ x install nika
 
 ## 代码洞察
 
-合计: **1,183,821** 行代码（覆盖前 5 种语言、共 **3888** 个文件）。
+合计: **1,195,714** 行代码（覆盖前 5 种语言、共 **3926** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Rust | 1,032,405 | 38,242 | 69,655 | 3081 |
-| Json | 87,700 | 0 | 0 | 445 |
-| Toml | 18,729 | 2,543 | 2,573 | 116 |
-| Sh | 14,909 | 5,660 | 1,799 | 190 |
+| Rust | 1,043,832 | 38,467 | 70,533 | 3117 |
+| Json | 87,770 | 0 | 0 | 445 |
+| Toml | 18,736 | 2,556 | 2,573 | 116 |
+| Sh | 15,297 | 5,740 | 1,831 | 192 |
 | JavaScript | 12,881 | 1,336 | 628 | 56 |
 
 ## OpenSSF Scorecard 评分
@@ -42,41 +42,41 @@ x install nika
 
 ## 发布
 
-- **最新版本**: `v0.125.2` (2026-11-26)
-- **最近提交**: 2026-12-02
+- **最新版本**: `v0.126.1` (2026-12-03)
+- **最近提交**: 2026-12-04
 - **Release 含资产**: 8 个
 
 ## 流行度
 
-- **Star**: 101 · **Fork**: 6 · **开放 issue**: 468 · **贡献者**: 3
+- **Star**: 101 · **Fork**: 6 · **开放 issue**: 477 · **贡献者**: 3
 
 ## 累计统计
 
-- **发布数**: 60 · **已合并 PR**: 1260 · **开放 PR**: 4 · **已关闭 issue**: 436 · **开放 issue**: 32 · **提交数**: 2653
+- **发布数**: 62 · **已合并 PR**: 1272 · **开放 PR**: 7 · **已关闭 issue**: 436 · **开放 issue**: 41 · **提交数**: 2665
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-03 | 7 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-04 | 13 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-04 | 22 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-06 | 60 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-08 | 60 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-13 | 60 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-04 | 9 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-05 | 15 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-05 | 24 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-07 | 62 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-09 | 62 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-14 | 62 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [multiple.intoto.jsonl](https://github.com/supernovae-st/nika/releases/download/v0.125.2/multiple.intoto.jsonl) | 26.9 KiB | `other` |
-| [nika-linux-arm64-0.125.2.tar.gz](https://github.com/supernovae-st/nika/releases/download/v0.125.2/nika-linux-arm64-0.125.2.tar.gz) | 32.3 MiB | `native/linux/arm64` |
-| [nika-linux-x64-0.125.2.tar.gz](https://github.com/supernovae-st/nika/releases/download/v0.125.2/nika-linux-x64-0.125.2.tar.gz) | 34.3 MiB | `native/unknown` |
-| [nika-macos-arm64-0.125.2.tar.gz](https://github.com/supernovae-st/nika/releases/download/v0.125.2/nika-macos-arm64-0.125.2.tar.gz) | 29.3 MiB | `native/darwin/arm64` |
-| [nika-macos-x64-0.125.2.tar.gz](https://github.com/supernovae-st/nika/releases/download/v0.125.2/nika-macos-x64-0.125.2.tar.gz) | 33.3 MiB | `native/darwin/x64` |
-| [nika-open-nika-check-wasm-0.125.2.tgz](https://github.com/supernovae-st/nika/releases/download/v0.125.2/nika-open-nika-check-wasm-0.125.2.tgz) | 1.3 MiB | `native/unknown` |
-| [nika-open-nika-check-wasm-0.125.2.tgz.sha256](https://github.com/supernovae-st/nika/releases/download/v0.125.2/nika-open-nika-check-wasm-0.125.2.tgz.sha256) | 104 B | `other` |
-| [SHA256SUMS](https://github.com/supernovae-st/nika/releases/download/v0.125.2/SHA256SUMS) | 388 B | `other` |
+| [multiple.intoto.jsonl](https://github.com/supernovae-st/nika/releases/download/v0.126.1/multiple.intoto.jsonl) | 25.0 KiB | `other` |
+| [nika-linux-arm64-0.126.1.tar.gz](https://github.com/supernovae-st/nika/releases/download/v0.126.1/nika-linux-arm64-0.126.1.tar.gz) | 32.8 MiB | `native/linux/arm64` |
+| [nika-linux-x64-0.126.1.tar.gz](https://github.com/supernovae-st/nika/releases/download/v0.126.1/nika-linux-x64-0.126.1.tar.gz) | 34.9 MiB | `native/unknown` |
+| [nika-macos-arm64-0.126.1.tar.gz](https://github.com/supernovae-st/nika/releases/download/v0.126.1/nika-macos-arm64-0.126.1.tar.gz) | 29.8 MiB | `native/darwin/arm64` |
+| [nika-macos-x64-0.126.1.tar.gz](https://github.com/supernovae-st/nika/releases/download/v0.126.1/nika-macos-x64-0.126.1.tar.gz) | 33.9 MiB | `native/darwin/x64` |
+| [nika-open-nika-check-wasm-0.126.1.tgz](https://github.com/supernovae-st/nika/releases/download/v0.126.1/nika-open-nika-check-wasm-0.126.1.tgz) | 1.3 MiB | `native/unknown` |
+| [nika-open-nika-check-wasm-0.126.1.tgz.sha256](https://github.com/supernovae-st/nika/releases/download/v0.126.1/nika-open-nika-check-wasm-0.126.1.tgz.sha256) | 104 B | `other` |
+| [SHA256SUMS](https://github.com/supernovae-st/nika/releases/download/v0.126.1/SHA256SUMS) | 388 B | `other` |
 
 ## 改进这些数据
 
@@ -87,4 +87,4 @@ nika 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261203.yml` · 2026-12-03T00:34:04Z._
+_数据快照: `data/card/261204.yml` · 2026-12-04T03:23:50Z._
