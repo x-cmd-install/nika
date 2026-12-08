@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 25631,
       "digest": "sha256:8d17b383798614ed8b5b0ede5a993e62632a53dcd1927117087353ead68fbeab",
-      "download_count": 14,
+      "download_count": 16,
       "created_at": "2026-12-03T03:55:17Z",
       "updated_at": "2026-12-03T03:55:17Z",
       "browser_download_url": "https://github.com/nika-open/nika/releases/download/v0.126.1/multiple.intoto.jsonl"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 34445564,
       "digest": "sha256:6480a504c5e59492500deab1aaacb76b47fb39c6b5885fbbff80f6011212bf09",
-      "download_count": 12,
+      "download_count": 13,
       "created_at": "2026-12-03T03:55:04Z",
       "updated_at": "2026-12-03T03:55:05Z",
       "browser_download_url": "https://github.com/nika-open/nika/releases/download/v0.126.1/nika-linux-arm64-0.126.1.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 36559033,
       "digest": "sha256:ef9d6fcb0da678ffa395b0352f18ac1cf55a8494b526b93e05607d8df551ffd0",
-      "download_count": 77,
+      "download_count": 203,
       "created_at": "2026-12-03T03:55:09Z",
       "updated_at": "2026-12-03T03:55:11Z",
       "browser_download_url": "https://github.com/nika-open/nika/releases/download/v0.126.1/nika-linux-x64-0.126.1.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 31284340,
       "digest": "sha256:e5f4d4291dd03369e980e183b22a328ba9d5337c37430bff851274a448e1b477",
-      "download_count": 20,
+      "download_count": 27,
       "created_at": "2026-12-03T03:54:53Z",
       "updated_at": "2026-12-03T03:54:55Z",
       "browser_download_url": "https://github.com/nika-open/nika/releases/download/v0.126.1/nika-macos-arm64-0.126.1.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 35511595,
       "digest": "sha256:62bc955ecf962efb606817577169d1af8fe0be2f291427b74ed6b879d3d96913",
-      "download_count": 12,
+      "download_count": 13,
       "created_at": "2026-12-03T03:54:58Z",
       "updated_at": "2026-12-03T03:55:00Z",
       "browser_download_url": "https://github.com/nika-open/nika/releases/download/v0.126.1/nika-macos-x64-0.126.1.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 1334324,
       "digest": "sha256:e1c85a27bf800849ea452af2f7c361a31d0b80b0fa530c53383d588ca1f3cd9c",
-      "download_count": 8,
+      "download_count": 17,
       "created_at": "2026-12-03T03:55:21Z",
       "updated_at": "2026-12-03T03:55:21Z",
       "browser_download_url": "https://github.com/nika-open/nika/releases/download/v0.126.1/nika-open-nika-check-wasm-0.126.1.tgz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 104,
       "digest": "sha256:796e3be64153bc992f651e64169c4bd0bc16c6e21cf3934997ba060c73441b79",
-      "download_count": 8,
+      "download_count": 10,
       "created_at": "2026-12-03T03:55:25Z",
       "updated_at": "2026-12-03T03:55:25Z",
       "browser_download_url": "https://github.com/nika-open/nika/releases/download/v0.126.1/nika-open-nika-check-wasm-0.126.1.tgz.sha256"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 388,
       "digest": "sha256:9ed27bc8fc2f0ead29596ac3312c38e10a7d4c189daf924bcbe2ba9a6585e38a",
-      "download_count": 85,
+      "download_count": 210,
       "created_at": "2026-12-03T03:55:14Z",
       "updated_at": "2026-12-03T03:55:14Z",
       "browser_download_url": "https://github.com/nika-open/nika/releases/download/v0.126.1/SHA256SUMS"
