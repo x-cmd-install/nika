@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 38170981,
       "digest": "sha256:096d58dd0c3ca5e78e71e70311709e75b0ab86c20b29e6f2ede4411922acd1dc",
-      "download_count": 96,
+      "download_count": 100,
       "created_at": "2026-12-09T17:05:48Z",
       "updated_at": "2026-12-09T17:05:50Z",
       "browser_download_url": "https://github.com/nika-open/nika/releases/download/v0.127.0/nika-linux-x64-0.127.0.tar.gz"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 388,
       "digest": "sha256:3e7fb73a8e02ffd7e64f718e2b343041c4fdcaf2c76f067c068140e7f1c1469a",
-      "download_count": 101,
+      "download_count": 105,
       "created_at": "2026-12-09T17:05:54Z",
       "updated_at": "2026-12-09T17:05:54Z",
       "browser_download_url": "https://github.com/nika-open/nika/releases/download/v0.127.0/SHA256SUMS"
