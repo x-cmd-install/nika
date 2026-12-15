@@ -14,13 +14,13 @@ x install nika
 
 ## Code insight
 
-Total: **1,287,446** lines of code across **4168** files in the top 5 languages.
+Total: **1,292,173** lines of code across **4179** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 1,132,769 | 40,201 | 76,660 | 3344 |
+| Rust | 1,137,493 | 40,273 | 76,927 | 3355 |
 | Json | 88,216 | 0 | 0 | 446 |
-| Toml | 18,720 | 2,553 | 2,559 | 117 |
+| Toml | 18,723 | 2,553 | 2,559 | 117 |
 | Sh | 16,341 | 6,030 | 1,937 | 205 |
 | JavaScript | 12,881 | 1,336 | 628 | 56 |
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.128.0` (2026-12-14)
-- **Last commit**: 2026-12-14
+- **Last commit**: 2026-12-15
 - **Assets in release**: 9
 
 ## Popularity
 
-- **Stars**: 103 · **Forks**: 6 · **Open issues**: 602 · **Contributors**: 3
+- **Stars**: 103 · **Forks**: 6 · **Open issues**: 650 · **Contributors**: 3
 
 ## Totals (cumulative)
 
-- **Releases**: 64 · **Merged PRs**: 1438 · **Open PRs**: 6 · **Closed issues**: 517 · **Open issues**: 85 · **Commits**: 2830
+- **Releases**: 64 · **Merged PRs**: 1450 · **Open PRs**: 6 · **Closed issues**: 527 · **Open issues**: 123 · **Commits**: 2842
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 8 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-15 | 16 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-15 | 23 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-17 | 64 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-19 | 64 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-24 | 64 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-15 | 8 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-16 | 16 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-16 | 23 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-18 | 64 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-20 | 64 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-25 | 64 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -88,4 +88,4 @@ Install metadata for nika lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T16:31:15Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T21:43:29Z._
