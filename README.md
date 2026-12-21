@@ -14,14 +14,14 @@ x install nika
 
 ## Code insight
 
-Total: **1,306,080** lines of code across **4189** files in the top 5 languages.
+Total: **1,326,334** lines of code across **4230** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 1,151,324 | 40,242 | 77,486 | 3371 |
-| Json | 88,350 | 0 | 0 | 446 |
+| Rust | 1,171,337 | 40,813 | 78,595 | 3412 |
+| Json | 88,461 | 0 | 0 | 446 |
 | Toml | 18,640 | 2,470 | 2,543 | 111 |
-| Sh | 16,363 | 6,034 | 1,939 | 205 |
+| Sh | 16,493 | 6,077 | 1,941 | 205 |
 | JavaScript | 12,881 | 1,336 | 628 | 56 |
 
 ## OpenSSF Scorecard
@@ -42,42 +42,42 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v0.128.1` (2026-12-17)
-- **Last commit**: 2026-12-20
+- **Latest**: `v0.129.0` (2026-12-21)
+- **Last commit**: 2026-12-21
 - **Assets in release**: 9
 
 ## Popularity
 
-- **Stars**: 103 · **Forks**: 6 · **Open issues**: 750 · **Contributors**: 3
+- **Stars**: 103 · **Forks**: 6 · **Open issues**: 753 · **Contributors**: 3
 
 ## Totals (cumulative)
 
-- **Releases**: 65 · **Merged PRs**: 1475 · **Open PRs**: 10 · **Closed issues**: 541 · **Open issues**: 209 · **Commits**: 2867
+- **Releases**: 66 · **Merged PRs**: 1486 · **Open PRs**: 7 · **Closed issues**: 545 · **Open issues**: 208 · **Commits**: 2878
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 9 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-21 | 17 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-21 | 20 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-23 | 64 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-25 | 65 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-30 | 65 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-21 | 9 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-22 | 18 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-22 | 21 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-24 | 65 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-26 | 66 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-31 | 66 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [BINARY-SHA256SUMS](https://github.com/supernovae-st/nika/releases/download/v0.128.1/BINARY-SHA256SUMS) | 380 B | `other` |
-| [multiple.intoto.jsonl](https://github.com/supernovae-st/nika/releases/download/v0.128.1/multiple.intoto.jsonl) | 24.1 KiB | `other` |
-| [nika-linux-arm64-0.128.1.tar.gz](https://github.com/supernovae-st/nika/releases/download/v0.128.1/nika-linux-arm64-0.128.1.tar.gz) | 35.2 MiB | `native/linux/arm64` |
-| [nika-linux-x64-0.128.1.tar.gz](https://github.com/supernovae-st/nika/releases/download/v0.128.1/nika-linux-x64-0.128.1.tar.gz) | 37.4 MiB | `native/unknown` |
-| [nika-macos-arm64-0.128.1.tar.gz](https://github.com/supernovae-st/nika/releases/download/v0.128.1/nika-macos-arm64-0.128.1.tar.gz) | 32.0 MiB | `native/darwin/arm64` |
-| [nika-macos-x64-0.128.1.tar.gz](https://github.com/supernovae-st/nika/releases/download/v0.128.1/nika-macos-x64-0.128.1.tar.gz) | 36.4 MiB | `native/darwin/x64` |
-| [nika-open-nika-check-wasm-0.128.1.tgz](https://github.com/supernovae-st/nika/releases/download/v0.128.1/nika-open-nika-check-wasm-0.128.1.tgz) | 1.3 MiB | `native/unknown` |
-| [nika-open-nika-check-wasm-0.128.1.tgz.sha256](https://github.com/supernovae-st/nika/releases/download/v0.128.1/nika-open-nika-check-wasm-0.128.1.tgz.sha256) | 104 B | `other` |
-| [SHA256SUMS](https://github.com/supernovae-st/nika/releases/download/v0.128.1/SHA256SUMS) | 388 B | `other` |
+| [BINARY-SHA256SUMS](https://github.com/supernovae-st/nika/releases/download/v0.129.0/BINARY-SHA256SUMS) | 380 B | `other` |
+| [multiple.intoto.jsonl](https://github.com/supernovae-st/nika/releases/download/v0.129.0/multiple.intoto.jsonl) | 26.2 KiB | `other` |
+| [nika-linux-arm64-0.129.0.tar.gz](https://github.com/supernovae-st/nika/releases/download/v0.129.0/nika-linux-arm64-0.129.0.tar.gz) | 35.9 MiB | `native/linux/arm64` |
+| [nika-linux-x64-0.129.0.tar.gz](https://github.com/supernovae-st/nika/releases/download/v0.129.0/nika-linux-x64-0.129.0.tar.gz) | 38.2 MiB | `native/unknown` |
+| [nika-macos-arm64-0.129.0.tar.gz](https://github.com/supernovae-st/nika/releases/download/v0.129.0/nika-macos-arm64-0.129.0.tar.gz) | 32.7 MiB | `native/darwin/arm64` |
+| [nika-macos-x64-0.129.0.tar.gz](https://github.com/supernovae-st/nika/releases/download/v0.129.0/nika-macos-x64-0.129.0.tar.gz) | 37.2 MiB | `native/darwin/x64` |
+| [nika-open-nika-check-wasm-0.129.0.tgz](https://github.com/supernovae-st/nika/releases/download/v0.129.0/nika-open-nika-check-wasm-0.129.0.tgz) | 1.3 MiB | `native/unknown` |
+| [nika-open-nika-check-wasm-0.129.0.tgz.sha256](https://github.com/supernovae-st/nika/releases/download/v0.129.0/nika-open-nika-check-wasm-0.129.0.tgz.sha256) | 104 B | `other` |
+| [SHA256SUMS](https://github.com/supernovae-st/nika/releases/download/v0.129.0/SHA256SUMS) | 388 B | `other` |
 
 ## Improve this data
 
@@ -88,4 +88,4 @@ Install metadata for nika lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T05:51:52Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T06:42:36Z._
