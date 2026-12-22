@@ -14,12 +14,12 @@ x install nika
 
 ## Code insight
 
-Total: **1,326,334** lines of code across **4230** files in the top 5 languages.
+Total: **1,325,350** lines of code across **4230** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Rust | 1,171,337 | 40,813 | 78,595 | 3412 |
-| Json | 88,461 | 0 | 0 | 446 |
+| Json | 87,477 | 0 | 0 | 446 |
 | Toml | 18,640 | 2,470 | 2,543 | 111 |
 | Sh | 16,493 | 6,077 | 1,941 | 205 |
 | JavaScript | 12,881 | 1,336 | 628 | 56 |
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 103 · **Forks**: 6 · **Open issues**: 753 · **Contributors**: 3
+- **Stars**: 104 · **Forks**: 7 · **Open issues**: 812 · **Contributors**: 3
 
 ## Totals (cumulative)
 
-- **Releases**: 66 · **Merged PRs**: 1486 · **Open PRs**: 7 · **Closed issues**: 545 · **Open issues**: 208 · **Commits**: 2878
+- **Releases**: 66 · **Merged PRs**: 1489 · **Open PRs**: 5 · **Closed issues**: 580 · **Open issues**: 232 · **Commits**: 2881
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 9 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-22 | 18 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-22 | 21 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-24 | 65 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-26 | 66 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-31 | 66 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-22 | 9 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-23 | 18 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-23 | 21 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-25 | 65 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-27 | 66 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-01 | 66 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -88,4 +88,4 @@ Install metadata for nika lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T06:42:36Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T07:25:24Z._
