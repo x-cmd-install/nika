@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 26812,
       "digest": "sha256:09214f463ac2d4b113d579065155af57c7f6c6293a390498acb9d8ea2b0ed231",
-      "download_count": 9,
+      "download_count": 12,
       "created_at": "2026-12-21T05:57:58Z",
       "updated_at": "2026-12-21T05:57:58Z",
       "browser_download_url": "https://github.com/nika-open/nika/releases/download/v0.129.0/multiple.intoto.jsonl"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 37608356,
       "digest": "sha256:f3348e0d7e53ec88e08081cff1d5980c308a76bc7ae8d89815987e5aed5447d3",
-      "download_count": 14,
+      "download_count": 15,
       "created_at": "2026-12-21T05:57:34Z",
       "updated_at": "2026-12-21T05:57:36Z",
       "browser_download_url": "https://github.com/nika-open/nika/releases/download/v0.129.0/nika-linux-arm64-0.129.0.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 40042833,
       "digest": "sha256:d49e9f27fd20321a806a33581a83e1847ccadf375353ab7ee7fa54a4ad6703f9",
-      "download_count": 186,
+      "download_count": 196,
       "created_at": "2026-12-21T05:57:39Z",
       "updated_at": "2026-12-21T05:57:41Z",
       "browser_download_url": "https://github.com/nika-open/nika/releases/download/v0.129.0/nika-linux-x64-0.129.0.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 38977602,
       "digest": "sha256:4bfc2847d1d1db1afee5da037d908a01727b47a5c1bf4fe551d51e7de45c200b",
-      "download_count": 9,
+      "download_count": 10,
       "created_at": "2026-12-21T05:57:29Z",
       "updated_at": "2026-12-21T05:57:31Z",
       "browser_download_url": "https://github.com/nika-open/nika/releases/download/v0.129.0/nika-macos-x64-0.129.0.tar.gz"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 388,
       "digest": "sha256:d3ed30422b9b10e27e543fa57927d4f67503ff62923e6744bc42d07ed0c54c1b",
-      "download_count": 139,
+      "download_count": 146,
       "created_at": "2026-12-21T05:57:44Z",
       "updated_at": "2026-12-21T05:57:44Z",
       "browser_download_url": "https://github.com/nika-open/nika/releases/download/v0.129.0/SHA256SUMS"
