@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 8 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-26 | 16 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-26 | 20 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-28 | 64 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-30 | 66 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2025-01-04 | 66 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-26 | 7 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-27 | 15 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-27 | 20 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-29 | 64 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-31 | 66 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-05 | 66 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -88,4 +88,4 @@ Install metadata for nika lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T07:28:38Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T06:50:49Z._
