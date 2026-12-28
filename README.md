@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 66 · **Merged PRs**: 1489 · **Open PRs**: 6 · **Closed issues**: 580 · **Open issues**: 249 · **Commits**: 2881
+- **Releases**: 66 · **Merged PRs**: 1489 · **Open PRs**: 11 · **Closed issues**: 580 · **Open issues**: 249 · **Commits**: 2881
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 7 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-27 | 15 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-27 | 20 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-29 | 64 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-31 | 66 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2025-01-05 | 66 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-28 | 6 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-29 | 13 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-29 | 20 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-07-01 | 64 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2026-01-02 | 66 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-07 | 66 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -88,4 +88,4 @@ Install metadata for nika lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T06:50:49Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T07:37:36Z._
