@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 104 · **Forks**: 7 · **Open issues**: 829 · **Contributors**: 3
+- **Stars**: 105 · **Forks**: 7 · **Open issues**: 829 · **Contributors**: 3
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 6 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-29 | 13 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-29 | 20 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-07-01 | 64 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2026-01-02 | 66 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2025-01-07 | 66 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-29 | 6 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-30 | 13 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-30 | 20 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-07-02 | 64 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2026-01-03 | 66 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-08 | 66 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -88,4 +88,4 @@ Install metadata for nika lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T07:37:36Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:49:20Z._
